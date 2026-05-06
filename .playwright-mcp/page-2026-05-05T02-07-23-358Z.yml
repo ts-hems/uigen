@@ -1,0 +1,81 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "React Component Generator" [ref=e5] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e6]:
+      - heading "Simple, transparent pricing" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Choose a plan that works for you. Upgrade or cancel at any time.
+      - generic [ref=e9]:
+        - button "Monthly" [ref=e10]
+        - button "Annual Save 20%" [ref=e11]:
+          - text: Annual
+          - generic [ref=e12]: Save 20%
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - heading "Free" [level=2] [ref=e17]
+            - paragraph [ref=e18]: Perfect for trying things out.
+          - generic [ref=e20]: $0
+          - list [ref=e21]:
+            - listitem [ref=e22]:
+              - img [ref=e23]
+              - generic [ref=e26]: 5 AI-generated components / month
+            - listitem [ref=e27]:
+              - img [ref=e28]
+              - generic [ref=e31]: Preview & export code
+            - listitem [ref=e32]:
+              - img [ref=e33]
+              - generic [ref=e36]: Community support
+          - button "Get Started" [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]: Most Popular
+          - generic [ref=e40]:
+            - heading "Pro" [level=2] [ref=e41]
+            - paragraph [ref=e42]: For individuals building real products.
+          - generic [ref=e43]:
+            - generic [ref=e44]: $19
+            - text: / mo
+          - list [ref=e45]:
+            - listitem [ref=e46]:
+              - img [ref=e47]
+              - generic [ref=e50]: Unlimited AI-generated components
+            - listitem [ref=e51]:
+              - img [ref=e52]
+              - generic [ref=e55]: Save & manage projects
+            - listitem [ref=e56]:
+              - img [ref=e57]
+              - generic [ref=e60]: Code editor with Monaco
+            - listitem [ref=e61]:
+              - img [ref=e62]
+              - generic [ref=e65]: Priority support
+            - listitem [ref=e66]:
+              - img [ref=e67]
+              - generic [ref=e70]: Early access to new features
+          - button "Start Free Trial" [ref=e71]
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - heading "Team" [level=2] [ref=e74]
+            - paragraph [ref=e75]: Collaborate across your entire team.
+          - generic [ref=e76]:
+            - generic [ref=e77]: $49
+            - text: / mo
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - img [ref=e80]
+              - generic [ref=e83]: Everything in Pro
+            - listitem [ref=e84]:
+              - img [ref=e85]
+              - generic [ref=e88]: Up to 10 team members
+            - listitem [ref=e89]:
+              - img [ref=e90]
+              - generic [ref=e93]: Shared project workspace
+            - listitem [ref=e94]:
+              - img [ref=e95]
+              - generic [ref=e98]: Team usage analytics
+            - listitem [ref=e99]:
+              - img [ref=e100]
+              - generic [ref=e103]: Dedicated support
+          - button "Contact Sales" [ref=e104]
+      - paragraph [ref=e105]: All plans include a 14-day free trial. No credit card required.
+  - alert [ref=e106]
